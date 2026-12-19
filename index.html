@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="THE GREEN">
+<meta name="theme-color" content="#0b0f14">
+<title>THE GREEN</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b0f14; overflow: hidden; }
+  iframe { border: none; width: 100%; height: 100vh; height: 100dvh; display: block; }
+</style>
+</head>
+<body>
+<iframe id="gasapp" allow="camera; microphone; clipboard-write" allowfullscreen></iframe>
+<script>
+  var gasUrl = 'https://script.google.com/macros/s/AKfycbz9bnkuhecdck8iRuJcJXsHe35WNuQjIVIeo_Pd5La829RhOvkbqW98ktBBpDIHwfBJ/exec';
+  document.getElementById('gasapp').src = gasUrl + window.location.search;
+</script>
+</body>
+</html>
